@@ -1,1 +1,139 @@
-null
+{
+    "results": [
+        {
+            "permission": "find accounts on the device",
+            "group": "Identity",
+            "type": "Device & app history"
+        },
+        {
+            "permission": "find accounts on the device",
+            "group": "Contacts",
+            "type": "Device & app history"
+        },
+        {
+            "permission": "read your contacts",
+            "group": "Contacts",
+            "type": "Device & app history"
+        },
+        {
+            "permission": "approximate location (network-based)",
+            "group": "Location",
+            "type": "Device & app history"
+        },
+        {
+            "permission": "precise location (GPS and network-based)",
+            "group": "Location",
+            "type": "Device & app history"
+        },
+        {
+            "permission": "directly call phone numbers",
+            "group": "Phone",
+            "type": "Device & app history"
+        },
+        {
+            "permission": "read phone status and identity",
+            "group": "Phone",
+            "type": "Device & app history"
+        },
+        {
+            "permission": "read the contents of your USB storage",
+            "group": "Photos/Media/Files",
+            "type": "Device & app history"
+        },
+        {
+            "permission": "modify or delete the contents of your USB storage",
+            "group": "Photos/Media/Files",
+            "type": "Device & app history"
+        },
+        {
+            "permission": "read the contents of your USB storage",
+            "group": "Storage",
+            "type": "Device & app history"
+        },
+        {
+            "permission": "modify or delete the contents of your USB storage",
+            "group": "Storage",
+            "type": "Device & app history"
+        },
+        {
+            "permission": "take pictures and videos",
+            "group": "Camera",
+            "type": "Device & app history"
+        },
+        {
+            "permission": "record audio",
+            "group": "Microphone",
+            "type": "Device & app history"
+        },
+        {
+            "permission": "view Wi-Fi connections",
+            "group": "Wi-Fi connection information",
+            "type": "Device & app history"
+        },
+        {
+            "permission": "read phone status and identity",
+            "group": "Device ID & call information",
+            "type": "Device & app history"
+        },
+        {
+            "permission": "view network connections",
+            "group": "Other",
+            "type": "Other"
+        },
+        {
+            "permission": "pair with Bluetooth devices",
+            "group": "Other",
+            "type": "Other"
+        },
+        {
+            "permission": "change network connectivity",
+            "group": "Other",
+            "type": "Other"
+        },
+        {
+            "permission": "disable your screen lock",
+            "group": "Other",
+            "type": "Other"
+        },
+        {
+            "permission": "full network access",
+            "group": "Other",
+            "type": "Other"
+        },
+        {
+            "permission": "change your audio settings",
+            "group": "Other",
+            "type": "Other"
+        },
+        {
+            "permission": "control Near Field Communication",
+            "group": "Other",
+            "type": "Other"
+        },
+        {
+            "permission": "run at startup",
+            "group": "Other",
+            "type": "Other"
+        },
+        {
+            "permission": "draw over other apps",
+            "group": "Other",
+            "type": "Other"
+        },
+        {
+            "permission": "control vibration",
+            "group": "Other",
+            "type": "Other"
+        },
+        {
+            "permission": "prevent device from sleeping",
+            "group": "Other",
+            "type": "Other"
+        },
+        {
+            "permission": "read Google service configuration",
+            "group": "Other",
+            "type": "Other"
+        }
+    ]
+}

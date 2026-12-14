@@ -1,5 +1,314 @@
 [
     {
+        "id": "ad7cbf92-64fe-4742-8851-b8d15d098f1f",
+        "date": "2026-12-13",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "good"
+    },
+    {
+        "id": "70010f64-387b-4d46-a25e-2c1485b9245a",
+        "date": "2026-12-13",
+        "score": 4,
+        "scoreText": "4",
+        "title": null,
+        "text": "good"
+    },
+    {
+        "id": "648b6b6f-10a5-4936-8079-f06e3e1b8d65",
+        "date": "2026-12-13",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "good"
+    },
+    {
+        "id": "eb544154-1403-45eb-b609-83bc97bed1d7",
+        "date": "2026-12-12",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "good , \ud83d\ude0a"
+    },
+    {
+        "id": "e109445d-e517-448d-aec7-f25d51b654f3",
+        "date": "2026-12-12",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "oky",
+        "vaf_app_quality_ads_presence": 2,
+        "vaf_app_quality_ads_frequency": 2,
+        "vaf_app_quality_performance": 2
+    },
+    {
+        "id": "def644a7-01f0-4abb-a03d-934571397cbe",
+        "date": "2026-12-12",
+        "score": 1,
+        "scoreText": "1",
+        "title": null,
+        "text": "first preference is namma yatri own vehicle. worst app",
+        "vaf_app_quality_stability": 1
+    },
+    {
+        "id": "4cfe6e68-155f-4913-9909-a5ff5b36c861",
+        "date": "2026-12-12",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "good"
+    },
+    {
+        "id": "06a872dc-3abf-47b5-9fbd-86908da088ee",
+        "date": "2026-12-12",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "good"
+    },
+    {
+        "id": "e8c72af2-5066-44a1-8654-b760a78120a4",
+        "date": "2026-12-11",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "good"
+    },
+    {
+        "id": "c326bc4a-a3e4-4a04-ac8c-f01ff4db725f",
+        "date": "2026-12-11",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "good nice \ud83d\udc4d"
+    },
+    {
+        "id": "c0044b50-fff3-4329-8ba1-1244ede996a7",
+        "date": "2026-12-11",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "very good"
+    },
+    {
+        "id": "bc11a7e2-7a93-4a45-b876-4cd94f036567",
+        "date": "2026-12-11",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "very good"
+    },
+    {
+        "id": "855120b0-8f64-4a00-a88c-b5721aace87e",
+        "date": "2026-12-11",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "very nice app"
+    },
+    {
+        "id": "4ee22073-25ef-4729-9725-03fd53fa620d",
+        "date": "2026-12-11",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "good"
+    },
+    {
+        "id": "29bc4dd3-1bf2-4da3-b5cb-3c89baa2a0c2",
+        "date": "2026-12-11",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "super \ud83d\udc4c",
+        "vaf_app_quality_usability": 1,
+        "vaf_app_quality_battery_efficiency": 1,
+        "vaf_app_quality_ads_presence": 1
+    },
+    {
+        "id": "ea6ff2e7-33a1-4ed0-b829-234c1a88a34e",
+        "date": "2026-12-10",
+        "score": 4,
+        "scoreText": "4",
+        "title": null,
+        "text": "good"
+    },
+    {
+        "id": "d59cd3ac-9ae8-425a-b821-287a2e05ea26",
+        "date": "2026-12-10",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "app bookings speed"
+    },
+    {
+        "id": "b40e0aae-dbbb-4d05-a2cd-da2af811a176",
+        "date": "2026-12-10",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "Good"
+    },
+    {
+        "id": "94781f95-e083-4473-adf9-dba9851ea79f",
+        "date": "2026-12-10",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "so very good super"
+    },
+    {
+        "id": "77b318d9-9bd7-4170-97f2-75cfe14527b7",
+        "date": "2026-12-10",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "good"
+    },
+    {
+        "id": "765a6e6f-8071-446c-ac5c-d2dadb649817",
+        "date": "2026-12-10",
+        "score": 1,
+        "scoreText": "1",
+        "title": null,
+        "text": "when I increase rs 10 but not interested and there is no showing pickup distance managing"
+    },
+    {
+        "id": "60df89a8-d892-43ea-bf53-8cf12c777cf4",
+        "date": "2026-12-10",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "Good \ud83d\udc4d"
+    },
+    {
+        "id": "1f4d0fee-e2d6-4974-b072-002377c30bdd",
+        "date": "2026-12-10",
+        "score": 1,
+        "scoreText": "1",
+        "title": null,
+        "text": "no rides"
+    },
+    {
+        "id": "158d95fc-0e9d-4213-8008-319a2cec803e",
+        "date": "2026-12-10",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "good"
+    },
+    {
+        "id": "dac34ad5-c31c-43ea-9f07-4081e0b37c95",
+        "date": "2026-12-09",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "my first ride"
+    },
+    {
+        "id": "c694ea5a-6dae-4bc8-9d44-2aeecbd75664",
+        "date": "2026-12-09",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "\ud83d\udc4d\ud83d\udc4d\ud83d\udc9a\ud83d\udc4d\ud83d\udc9a\ud83d\udc4d\ud83d\udc9a\ud83d\udc4d"
+    },
+    {
+        "id": "bd0822dc-c6f4-4075-9abc-8bc620b838c8",
+        "date": "2026-12-09",
+        "score": 1,
+        "scoreText": "1",
+        "title": null,
+        "text": "very bed service"
+    },
+    {
+        "id": "8f4d8cd9-5fec-49cb-a908-de6bc6fe13c5",
+        "date": "2026-12-09",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "namma yatri app is good. try to give good \ud83d\udc4d"
+    },
+    {
+        "id": "86fb87d2-afe9-4af8-ba27-0cde7f7286b8",
+        "date": "2026-12-09",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "sure"
+    },
+    {
+        "id": "837aba54-e2f6-4ef5-b3fb-be9a69e2d180",
+        "date": "2026-12-09",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "good \ud83d\udc4d"
+    },
+    {
+        "id": "3bcb27df-d6a5-4c24-a149-f5dc06e11fbd",
+        "date": "2026-12-09",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "ok"
+    },
+    {
+        "id": "0cb291c3-daf5-4eda-9c0b-30aec2bb0210",
+        "date": "2026-12-09",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "good"
+    },
+    {
+        "id": "d8596fb9-aa38-42a0-9b86-9de61e488509",
+        "date": "2026-12-08",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "super ride",
+        "vaf_app_quality_performance": 1,
+        "vaf_app_quality_battery_heat": 1,
+        "vaf_app_quality_battery_efficiency": 1
+    },
+    {
+        "id": "d4f2dc17-a787-45e1-b75d-e5fa1a499cb2",
+        "date": "2026-12-08",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "good but bookings so lest"
+    },
+    {
+        "id": "c488c3f4-e741-41d2-9e75-534e5efa2a86",
+        "date": "2026-12-08",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "super and fastest app"
+    },
+    {
+        "id": "818e184f-07ea-41d2-a3aa-5191ba3d94ee",
+        "date": "2026-12-08",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "good"
+    },
+    {
+        "id": "5c645519-f55e-4625-8be6-938377c7b976",
+        "date": "2026-12-08",
+        "score": 1,
+        "scoreText": "1",
+        "title": null,
+        "text": "Tried for the first time at airport after entering pickup point they told to recharge for 270 I did now it is showing no show reshuffling que position that is position 32",
+        "vaf_app_quality_battery_heat": 1,
+        "vaf_app_quality_battery_efficiency": 1,
+        "vaf_app_quality_ads_presence": 2
+    },
+    {
         "id": "ebd887e7-d361-43c1-b313-52970b5b721d",
         "date": "2026-09-24",
         "score": 1,

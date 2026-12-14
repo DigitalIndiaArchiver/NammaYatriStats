@@ -2,102 +2,127 @@
     "results": [
         {
             "permission": "read your contacts",
-            "type": "Contacts"
+            "group": "Contacts",
+            "type": "Device & app history"
         },
         {
             "permission": "modify your contacts",
-            "type": "Contacts"
+            "group": "Contacts",
+            "type": "Device & app history"
         },
         {
             "permission": "approximate location (network-based)",
-            "type": "Location"
+            "group": "Location",
+            "type": "Device & app history"
         },
         {
             "permission": "precise location (GPS and network-based)",
-            "type": "Location"
+            "group": "Location",
+            "type": "Device & app history"
         },
         {
             "permission": "read your text messages (SMS or MMS)",
-            "type": "SMS"
+            "group": "SMS",
+            "type": "Device & app history"
         },
         {
             "permission": "receive text messages (SMS)",
-            "type": "SMS"
+            "group": "SMS",
+            "type": "Device & app history"
         },
         {
             "permission": "send SMS messages",
-            "type": "SMS"
+            "group": "SMS",
+            "type": "Device & app history"
         },
         {
             "permission": "directly call phone numbers",
-            "type": "Phone"
+            "group": "Phone",
+            "type": "Device & app history"
         },
         {
             "permission": "read phone status and identity",
-            "type": "Phone"
+            "group": "Phone",
+            "type": "Device & app history"
         },
         {
             "permission": "read the contents of your USB storage",
-            "type": "Photos/Media/Files"
+            "group": "Photos/Media/Files",
+            "type": "Device & app history"
         },
         {
             "permission": "modify or delete the contents of your USB storage",
-            "type": "Photos/Media/Files"
+            "group": "Photos/Media/Files",
+            "type": "Device & app history"
         },
         {
             "permission": "read the contents of your USB storage",
-            "type": "Storage"
+            "group": "Storage",
+            "type": "Device & app history"
         },
         {
             "permission": "modify or delete the contents of your USB storage",
-            "type": "Storage"
+            "group": "Storage",
+            "type": "Device & app history"
         },
         {
             "permission": "take pictures and videos",
-            "type": "Camera"
+            "group": "Camera",
+            "type": "Device & app history"
         },
         {
             "permission": "record audio",
-            "type": "Microphone"
+            "group": "Microphone",
+            "type": "Device & app history"
         },
         {
             "permission": "view Wi-Fi connections",
-            "type": "Wi-Fi connection information"
+            "group": "Wi-Fi connection information",
+            "type": "Device & app history"
         },
         {
             "permission": "read phone status and identity",
-            "type": "Device ID & call information"
+            "group": "Device ID & call information",
+            "type": "Device & app history"
         },
         {
             "permission": "view network connections",
+            "group": "Other",
             "type": "Other"
         },
         {
             "permission": "full network access",
+            "group": "Other",
             "type": "Other"
         },
         {
             "permission": "control Near Field Communication",
+            "group": "Other",
             "type": "Other"
         },
         {
             "permission": "run at startup",
+            "group": "Other",
             "type": "Other"
         },
         {
             "permission": "draw over other apps",
+            "group": "Other",
             "type": "Other"
         },
         {
             "permission": "control vibration",
+            "group": "Other",
             "type": "Other"
         },
         {
             "permission": "prevent device from sleeping",
+            "group": "Other",
             "type": "Other"
         },
         {
             "permission": "read Google service configuration",
+            "group": "Other",
             "type": "Other"
         }
     ]

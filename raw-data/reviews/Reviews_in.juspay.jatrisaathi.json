@@ -1,5 +1,227 @@
 [
     {
+        "id": "a8064fa1-89c0-416e-be10-8f1aa5ad7747",
+        "date": "2026-12-13",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "very good service, overall experience in my journey is up to the mark..."
+    },
+    {
+        "id": "c9ed6cd1-5850-4e5f-8bbf-d2ba352740f4",
+        "date": "2026-12-12",
+        "score": 1,
+        "scoreText": "1",
+        "title": null,
+        "text": "Very bad experience. I had been charged twice for a ride and after raising the issue, no one take response. After waiting for almost 7 days, I have not found any response from the yatri sathi. Worst customer service, I have seen ever."
+    },
+    {
+        "id": "a6b7ce75-c81c-4c00-ad39-8cb76054b1b4",
+        "date": "2026-12-12",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "good"
+    },
+    {
+        "id": "97e2ebf5-2028-4f45-b8ae-aa92a9c9888f",
+        "date": "2026-12-12",
+        "score": 1,
+        "scoreText": "1",
+        "title": null,
+        "text": "very bad app no one accept the ride just only price is low but the rider will not accept the ride"
+    },
+    {
+        "id": "4b50208a-eb6a-458c-ba6a-4d8917f03a73",
+        "date": "2026-12-12",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "good app"
+    },
+    {
+        "id": "4a102343-fc7b-4146-8c88-726c401fe311",
+        "date": "2026-12-12",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "very good app"
+    },
+    {
+        "id": "419170f6-0f95-4142-86a7-930e019c2d22",
+        "date": "2026-12-12",
+        "score": 3,
+        "scoreText": "3",
+        "title": null,
+        "text": "Somtimes fairs are too high, driver cancelled rides frequently..."
+    },
+    {
+        "id": "36619e18-534f-465a-a9f5-09632a66e717",
+        "date": "2026-12-12",
+        "score": 1,
+        "scoreText": "1",
+        "title": null,
+        "text": "driver taken extra 100 rupees"
+    },
+    {
+        "id": "14bd91eb-414c-49c5-a90a-7977ae74f49d",
+        "date": "2026-12-12",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "very good service"
+    },
+    {
+        "id": "f0f695a8-51d0-4c7f-a68d-122058768bd2",
+        "date": "2026-12-11",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "excellent"
+    },
+    {
+        "id": "bb79c6a5-add3-4531-9377-8106fa3e132d",
+        "date": "2026-12-11",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "Nice \ud83d\udc4d Journey"
+    },
+    {
+        "id": "b41247ce-579b-4e74-956c-d74261536701",
+        "date": "2026-12-11",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "Cabs are cheap than other platform"
+    },
+    {
+        "id": "92cde00a-77f8-4d3e-b2a7-8974a88e4c39",
+        "date": "2026-12-11",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "thak you"
+    },
+    {
+        "id": "470aec2b-5e00-41ff-928d-87249a79180f",
+        "date": "2026-12-11",
+        "score": 3,
+        "scoreText": "3",
+        "title": null,
+        "text": "Response is very poor",
+        "vaf_app_quality_ads_presence": 2,
+        "vaf_app_quality_ads_frequency": 3,
+        "vaf_app_quality_battery_efficiency": 3
+    },
+    {
+        "id": "3eb0e989-f7b6-440e-a6b9-d3a2bc851b77",
+        "date": "2026-12-11",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "excellent\ud83d\udcaf\ud83d\udc4d"
+    },
+    {
+        "id": "5a969526-d871-41f5-ad6f-dd8d83018291",
+        "date": "2026-12-10",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "good"
+    },
+    {
+        "id": "1bb28968-5f15-40f7-9ae4-18584964cea0",
+        "date": "2026-12-10",
+        "score": 3,
+        "scoreText": "3",
+        "title": null,
+        "text": "good"
+    },
+    {
+        "id": "1b1b5b0a-a724-4de1-a29f-9104ccdf73fa",
+        "date": "2026-12-10",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "good"
+    },
+    {
+        "id": "ce0659b2-0816-4ae8-bd25-1718b1ab0ed1",
+        "date": "2026-12-09",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "good job"
+    },
+    {
+        "id": "95ddb381-97a6-42f4-ba0f-c713ea36b20a",
+        "date": "2026-12-09",
+        "score": 4,
+        "scoreText": "4",
+        "title": null,
+        "text": "good"
+    },
+    {
+        "id": "92d2f656-8945-4663-aeea-54c7ee6348e4",
+        "date": "2026-12-09",
+        "score": 2,
+        "scoreText": "2",
+        "title": null,
+        "text": "uber is better and more reliable",
+        "vaf_app_quality_ads_frequency": 2,
+        "vaf_app_quality_performance": 1,
+        "vaf_app_quality_ads_presence": 2
+    },
+    {
+        "id": "8150ec3d-c81d-4e95-a71e-b26a7be3aa17",
+        "date": "2026-12-09",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "very good"
+    },
+    {
+        "id": "faaea481-f1d7-444d-9808-26b0aa1c47cd",
+        "date": "2026-12-08",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "good man"
+    },
+    {
+        "id": "83678870-aabf-44ea-968f-a3cf576a882e",
+        "date": "2026-12-08",
+        "score": 2,
+        "scoreText": "2",
+        "title": null,
+        "text": "nice"
+    },
+    {
+        "id": "71767a4f-4e5a-4b1d-b8f5-1ec2251c9000",
+        "date": "2026-12-08",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "helpfull app"
+    },
+    {
+        "id": "5fafa3a9-c5c1-4d1a-b8a2-f65e2812f201",
+        "date": "2026-12-08",
+        "score": 1,
+        "scoreText": "1",
+        "title": null,
+        "text": "driver extra charge payment pura duniya ghumakeleke aaya"
+    },
+    {
+        "id": "2bdd7e37-2a23-46e0-bb1e-ebb369f797e8",
+        "date": "2026-12-08",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "excellent"
+    },
+    {
         "id": "cb9d4f41-ae3f-4b7c-98bc-3eaa44095334",
         "date": "2026-09-07",
         "score": 5,
