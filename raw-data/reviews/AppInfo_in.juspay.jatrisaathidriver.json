@@ -11,16 +11,16 @@
     "installs": "500,000+",
     "minInstalls": 500000,
     "maxInstalls": 530070,
-    "score": 4.8057013,
+    "score": 4.8052197,
     "scoreText": "4.8",
-    "ratings": 78016,
+    "ratings": 78048,
     "reviews": "https://gplayapi.cashlessconsumer.in/api/apps/in.juspay.jatrisaathidriver/reviews",
     "histogram": {
-        "1": 1864,
-        "2": 708,
-        "3": 1176,
-        "4": 3221,
-        "5": 71044
+        "1": 1877,
+        "2": 705,
+        "3": 1172,
+        "4": 3229,
+        "5": 71062
     },
     "price": 0,
     "free": true,

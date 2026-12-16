@@ -11,16 +11,16 @@
     "installs": "100,000+",
     "minInstalls": 100000,
     "maxInstalls": 169437,
-    "score": 4.8926125,
+    "score": 4.8924484,
     "scoreText": "4.9",
-    "ratings": 13101,
+    "ratings": 13103,
     "reviews": "https://gplayapi.cashlessconsumer.in/api/apps/in.mobility.manayatripartner/reviews",
     "histogram": {
         "1": 169,
         "2": 69,
         "3": 89,
         "4": 339,
-        "5": 12432
+        "5": 12433
     },
     "price": 0,
     "free": true,

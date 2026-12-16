@@ -1,5 +1,29 @@
 [
     {
+        "id": "ea235fb1-dd57-42da-a53d-c2fd31f4c0aa",
+        "date": "2026-12-15",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "\ud83d\ude0a"
+    },
+    {
+        "id": "6dca18ac-d5c6-492c-a70f-f4db897ccdfe",
+        "date": "2026-12-15",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "excellent l"
+    },
+    {
+        "id": "5249d4af-a898-4bf4-b763-ea3826b4b06e",
+        "date": "2026-12-15",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "nice"
+    },
+    {
         "id": "a1b98975-1933-464f-b5c2-a03529a18cfc",
         "date": "2026-12-14",
         "score": 5,
@@ -16,6 +40,14 @@
         "text": "The most reliable and dependable app for drivers as well as customers. The only app that follows government fares without any mystery or surprises. You never find a sad, moody, cranky or irritated driver bcoz they get paid for their efforts. Need to create more awareness. An agressive and creative marketing team is really needed."
     },
     {
+        "id": "514f518f-9a20-4c4c-a9c5-9cb88fe3a3d5",
+        "date": "2026-12-14",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "super sir guru"
+    },
+    {
         "id": "3ec9284b-dc93-4e46-945a-306a5b516e72",
         "date": "2026-12-14",
         "score": 5,
@@ -30,6 +62,17 @@
         "scoreText": "1",
         "title": null,
         "text": "no rate"
+    },
+    {
+        "id": "0b5115ee-ce0b-47ac-b4f4-7dbf12102f66",
+        "date": "2026-12-14",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "this app is geniuenly excellent",
+        "vaf_app_quality_battery_heat": 2,
+        "vaf_app_quality_ads_frequency": 2,
+        "vaf_app_quality_usability": 1
     },
     {
         "id": "b92bf468-6eb6-45b1-b379-2fbed844a815",
