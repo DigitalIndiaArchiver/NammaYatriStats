@@ -1,5 +1,123 @@
 [
     {
+        "id": "ebbd0121-e901-40df-a3d9-5a8277741913",
+        "date": "2026-12-16",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "good"
+    },
+    {
+        "id": "d6a07da2-a8d4-476c-90cf-c516c3f6994e",
+        "date": "2026-12-16",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "some drivers cancelled"
+    },
+    {
+        "id": "aeff0915-aee3-491f-80b7-f7226ccada50",
+        "date": "2026-12-16",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "Easy to use and pocket friendly"
+    },
+    {
+        "id": "a3cf8047-4a88-4d46-a495-4edba12056b6",
+        "date": "2026-12-16",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "very nice and comfortable service \ud83d\ude0a"
+    },
+    {
+        "id": "a0e60131-cd43-4838-8ecd-4788ec2df104",
+        "date": "2026-12-16",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "i am happy"
+    },
+    {
+        "id": "98ee9956-42da-473c-93e5-9f332c6a755a",
+        "date": "2026-12-16",
+        "score": 4,
+        "scoreText": "4",
+        "title": null,
+        "text": "all the taxis are old. pls bring new cars",
+        "vaf_app_quality_ads_frequency": 3,
+        "vaf_app_quality_battery_efficiency": 3,
+        "vaf_app_quality_ads_intrusiveness": 3
+    },
+    {
+        "id": "894028f3-b80c-4122-a574-3576222acaf5",
+        "date": "2026-12-16",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "OK ride minimum cost best ride booking aap"
+    },
+    {
+        "id": "5f174d48-a94e-4059-9a6b-2f17089367f0",
+        "date": "2026-12-16",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "Mostly users friendly, but after late evening & night some drivers denied to move place where passenger wishing to move, if that place is undesired for the drivers.",
+        "vaf_app_quality_ads_intrusiveness": 1,
+        "vaf_app_quality_ads_frequency": 1,
+        "vaf_app_quality_ads_presence": 2
+    },
+    {
+        "id": "582ee1d9-0b2b-4202-80c1-5a7956db216b",
+        "date": "2026-12-16",
+        "score": 1,
+        "scoreText": "1",
+        "title": null,
+        "text": "no responsibility of"
+    },
+    {
+        "id": "52c5619f-1335-424d-bd8c-0b8504f88209",
+        "date": "2026-12-16",
+        "score": 4,
+        "scoreText": "4",
+        "title": null,
+        "text": "gets the job done"
+    },
+    {
+        "id": "25ae6bdc-7533-444d-8019-52e8f2948eb9",
+        "date": "2026-12-16",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "very easy to get in crisis time"
+    },
+    {
+        "id": "181284f7-6187-416e-9d33-51815e1d8d4f",
+        "date": "2026-12-16",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "service good"
+    },
+    {
+        "id": "0f053cb9-3da5-489c-9e61-0a86bbe26126",
+        "date": "2026-12-16",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "nice"
+    },
+    {
+        "id": "009f51ab-cbf2-4927-a1c9-a697a57fe3bd",
+        "date": "2026-12-16",
+        "score": 3,
+        "scoreText": "3",
+        "title": null,
+        "text": "good ride"
+    },
+    {
         "id": "e7dbf4d2-079e-423d-8034-96fb21663002",
         "date": "2026-12-15",
         "score": 4,
