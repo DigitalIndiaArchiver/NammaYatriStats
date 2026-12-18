@@ -1,5 +1,48 @@
 [
     {
+        "id": "e21bb4c2-b4fe-4239-a9c3-69eaf601e72f",
+        "date": "2026-12-17",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "very good ride"
+    },
+    {
+        "id": "784ab323-4c45-46ed-9462-96450b96352a",
+        "date": "2026-12-17",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "smoth riding,."
+    },
+    {
+        "id": "553a77a5-a800-4296-ade7-d786412ec7c4",
+        "date": "2026-12-17",
+        "score": 3,
+        "scoreText": "3",
+        "title": null,
+        "text": "Pocket Friendly"
+    },
+    {
+        "id": "4c033a44-9e54-4b48-885c-4d35934ad628",
+        "date": "2026-12-17",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "Very good cab booking application.",
+        "vaf_app_quality_battery_efficiency": 2,
+        "vaf_app_quality_stability": 1,
+        "vaf_app_quality_visual_appeal": 1
+    },
+    {
+        "id": "00753417-677d-4b81-abd2-7f3d216d6532",
+        "date": "2026-12-17",
+        "score": 1,
+        "scoreText": "1",
+        "title": null,
+        "text": "\u2022 I am formally complaining and sharing my experience about \u2060\u2060\u2060shuttle service L3363 Kolkata. \u2022 T\u2060he driver unilaterally rerouted \u2060without notice and asked me to c\u2060ancel the booking, which the sys\u2060\u2060tem failed to allow. \u2022 Due to this\u2060 unprofessional experience and t\u2060he resulting unreliability, I se\u2060\u2060\u2060cured alternative transportation\u2060 with Cityflo.\u2060\u2060\u2060 which is reliable."
+    },
+    {
         "id": "ebbd0121-e901-40df-a3d9-5a8277741913",
         "date": "2026-12-16",
         "score": 5,
