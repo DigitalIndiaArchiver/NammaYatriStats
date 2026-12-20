@@ -11,17 +11,17 @@
     "summary": "Zero Commission Rides - Low Cancellations, Fast Pickups & Affordable Fares.",
     "installs": "500,000+",
     "minInstalls": 500000,
-    "maxInstalls": 823699,
-    "score": 4.588395,
+    "maxInstalls": 823729,
+    "score": 4.585145,
     "scoreText": "4.6",
-    "ratings": 11207,
+    "ratings": 11208,
     "reviews": "https://gplayapi.cashlessconsumer.in/api/apps/net.openkochi.yatri/reviews",
     "histogram": {
-        "1": 670,
+        "1": 679,
         "2": 110,
         "3": 263,
-        "4": 1066,
-        "5": 9092
+        "4": 1065,
+        "5": 9085
     },
     "price": 0,
     "free": true,

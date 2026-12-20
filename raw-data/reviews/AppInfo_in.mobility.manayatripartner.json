@@ -10,17 +10,17 @@
     "summary": "Zero Commission app for Drivers, with Direct Payment from Customers",
     "installs": "100,000+",
     "minInstalls": 100000,
-    "maxInstalls": 169725,
-    "score": 4.892694,
+    "maxInstalls": 169776,
+    "score": 4.8930197,
     "scoreText": "4.9",
-    "ratings": 13124,
+    "ratings": 13133,
     "reviews": "https://gplayapi.cashlessconsumer.in/api/apps/in.mobility.manayatripartner/reviews",
     "histogram": {
         "1": 169,
         "2": 69,
         "3": 89,
-        "4": 339,
-        "5": 12454
+        "4": 338,
+        "5": 12465
     },
     "price": 0,
     "free": true,

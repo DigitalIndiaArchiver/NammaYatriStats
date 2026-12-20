@@ -2,16 +2,16 @@
     "results": {
         "sharedData": [
             {
-                "data": "Files and docs",
-                "optional": false,
-                "purpose": "App functionality",
-                "type": "Files and docs"
-            },
-            {
                 "data": "Phone number",
                 "optional": false,
                 "purpose": "App functionality, Analytics, Developer communications, Fraud prevention, security, and compliance, Account management",
                 "type": "Personal info"
+            },
+            {
+                "data": "Files and docs",
+                "optional": false,
+                "purpose": "App functionality",
+                "type": "Files and docs"
             },
             {
                 "data": "Approximate location",
@@ -27,18 +27,6 @@
             }
         ],
         "collectedData": [
-            {
-                "data": "Contacts",
-                "optional": true,
-                "purpose": "App functionality, Fraud prevention, security, and compliance, Personalization",
-                "type": "Contacts"
-            },
-            {
-                "data": "Files and docs",
-                "optional": true,
-                "purpose": "App functionality, Developer communications",
-                "type": "Files and docs"
-            },
             {
                 "data": "Name",
                 "optional": false,
@@ -64,12 +52,6 @@
                 "type": "Personal info"
             },
             {
-                "data": "Device or other IDs",
-                "optional": true,
-                "purpose": "App functionality, Analytics, Developer communications, Fraud prevention, security, and compliance, Personalization",
-                "type": "Device or other IDs"
-            },
-            {
                 "data": "Emails",
                 "optional": true,
                 "purpose": "App functionality, Analytics, Developer communications, Advertising or marketing, Fraud prevention, security, and compliance, Account management",
@@ -80,6 +62,24 @@
                 "optional": true,
                 "purpose": "App functionality, Account management",
                 "type": "Messages"
+            },
+            {
+                "data": "Files and docs",
+                "optional": true,
+                "purpose": "App functionality, Developer communications",
+                "type": "Files and docs"
+            },
+            {
+                "data": "Device or other IDs",
+                "optional": true,
+                "purpose": "App functionality, Analytics, Developer communications, Fraud prevention, security, and compliance, Personalization",
+                "type": "Device or other IDs"
+            },
+            {
+                "data": "Contacts",
+                "optional": true,
+                "purpose": "App functionality, Fraud prevention, security, and compliance, Personalization",
+                "type": "Contacts"
             }
         ],
         "securityPractices": [
