@@ -1,5 +1,101 @@
 [
     {
+        "id": "f44c4223-cf61-4377-84a2-0dbcfa42495d",
+        "date": "2026-12-20",
+        "score": 1,
+        "scoreText": "1",
+        "title": null,
+        "text": "not getting ride in time....we have to wait more than waiting time...cars are showing available but no one is accepting the ride....poor one..."
+    },
+    {
+        "id": "ec2f3d78-3477-46e4-a66f-c9e9a6956631",
+        "date": "2026-12-20",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "Quick and Fair Rides"
+    },
+    {
+        "id": "d79d7446-238a-485b-9771-2e3c9a227d06",
+        "date": "2026-12-20",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "great driver"
+    },
+    {
+        "id": "d35d2801-cc75-48f0-893f-34ed67194f79",
+        "date": "2026-12-20",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "best arrangement and cost"
+    },
+    {
+        "id": "ce74ed23-2beb-461f-aafa-f384f322e916",
+        "date": "2026-12-20",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "wonderful experience keep it up"
+    },
+    {
+        "id": "9ff62969-b15f-4b7f-b06e-d3384cb76e60",
+        "date": "2026-12-20",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "good"
+    },
+    {
+        "id": "88a553a1-23df-4a36-9809-95932a62f1e3",
+        "date": "2026-12-20",
+        "score": 3,
+        "scoreText": "3",
+        "title": null,
+        "text": "okk"
+    },
+    {
+        "id": "84d64839-66c4-4e5d-abdf-757b75a487d4",
+        "date": "2026-12-20",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "ok"
+    },
+    {
+        "id": "3b6567e8-9b4a-4e5f-8280-5fcb74fab5fc",
+        "date": "2026-12-20",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "good service"
+    },
+    {
+        "id": "2f1d16f6-e2c9-4782-a618-5686e3ad6e24",
+        "date": "2026-12-20",
+        "score": 1,
+        "scoreText": "1",
+        "title": null,
+        "text": "too many ads and pop ups, impossible to cancel a ride."
+    },
+    {
+        "id": "2a743f1d-9385-419d-ad91-0d3b26df891f",
+        "date": "2026-12-20",
+        "score": 1,
+        "scoreText": "1",
+        "title": null,
+        "text": "Lately, it has become a nightmare. You never find them when you need one."
+    },
+    {
+        "id": "14031390-eb16-49ac-932b-475cec49be59",
+        "date": "2026-12-20",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "all ok..good driver"
+    },
+    {
         "id": "fae178f4-1ebb-4a18-a656-833c11c3395a",
         "date": "2026-12-19",
         "score": 5,
