@@ -11,16 +11,16 @@
     "installs": "100,000+",
     "minInstalls": 100000,
     "maxInstalls": 497898,
-    "score": 4.837191,
+    "score": 4.8377485,
     "scoreText": "4.8",
-    "ratings": 51351,
+    "ratings": 51377,
     "reviews": "https://gplayapi.cashlessconsumer.in/api/apps/net.openkochi.yatripartner/reviews",
     "histogram": {
-        "1": 1158,
+        "1": 1150,
         "2": 289,
-        "3": 619,
-        "4": 1617,
-        "5": 47664
+        "3": 610,
+        "4": 1640,
+        "5": 47684
     },
     "price": 0,
     "free": true,

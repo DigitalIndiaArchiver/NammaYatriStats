@@ -1,5 +1,96 @@
 [
     {
+        "id": "fc056045-f65b-4ff6-a60a-ca77c418c9b0",
+        "date": "2026-12-21",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "good"
+    },
+    {
+        "id": "fc052c67-1a22-4f39-a100-f813ff923c4f",
+        "date": "2026-12-21",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "good experience"
+    },
+    {
+        "id": "edcb8494-057f-4c3c-8085-83dd71579b9c",
+        "date": "2026-12-21",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "I am RATING just because of the GUI it's so clean. SOO minimalist. perfect combination, nowadays I don't usually see apps this clean. hope you guys don't add any AI bs in future to ruin the UI"
+    },
+    {
+        "id": "ecdd4bcf-e856-44f4-84f1-8d2940ea9307",
+        "date": "2026-12-21",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "very good service."
+    },
+    {
+        "id": "b8857ded-dd11-4634-8a27-c574abad87cd",
+        "date": "2026-12-21",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "very good service"
+    },
+    {
+        "id": "908a0e0f-464f-4148-9f53-772d59a1e0e9",
+        "date": "2026-12-21",
+        "score": 2,
+        "scoreText": "2",
+        "title": null,
+        "text": "RUBBISH APP NO CUSTOMER SERVICE"
+    },
+    {
+        "id": "6ca53b9e-844c-4e0b-9be4-6940eba565e2",
+        "date": "2026-12-21",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "v good"
+    },
+    {
+        "id": "67126d15-00cc-4670-a611-2ea67c98c2fa",
+        "date": "2026-12-21",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "Excellent service.Shaw is outstanding."
+    },
+    {
+        "id": "425bd526-8e82-4ff8-8928-112386919af4",
+        "date": "2026-12-21",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "very good service"
+    },
+    {
+        "id": "3a4c8dbc-8b68-42f9-b157-07b4ae4cf96b",
+        "date": "2026-12-21",
+        "score": 1,
+        "scoreText": "1",
+        "title": null,
+        "text": "Terrible experience, the app glitches tremendously. At one point it stopped showing me shuttle service and my shuttle passes are now done. A whole month's passes that I paid for are not available for me to use. Absolute scam. Never going to use YS again after my passes are complete.",
+        "vaf_app_quality_visual_appeal": 2,
+        "vaf_app_quality_usability": 2,
+        "vaf_app_quality_ads_presence": 1
+    },
+    {
+        "id": "112dcbc9-4f7f-46e2-81b1-dac9b36957e6",
+        "date": "2026-12-21",
+        "score": 4,
+        "scoreText": "4",
+        "title": null,
+        "text": "server is always down, very slow app"
+    },
+    {
         "id": "f44c4223-cf61-4377-84a2-0dbcfa42495d",
         "date": "2026-12-20",
         "score": 1,
