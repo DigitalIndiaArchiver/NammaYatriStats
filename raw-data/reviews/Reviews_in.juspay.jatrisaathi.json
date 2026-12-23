@@ -1,5 +1,72 @@
 [
     {
+        "id": "d538f4de-ca8c-49f4-a4a1-757b63adcabc",
+        "date": "2026-12-22",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "good"
+    },
+    {
+        "id": "a4b00674-4ffa-4bf8-b4f9-df9b263a7a32",
+        "date": "2026-12-22",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "good"
+    },
+    {
+        "id": "743aef02-2afd-43be-94d8-1daa8a2075b6",
+        "date": "2026-12-22",
+        "score": 4,
+        "scoreText": "4",
+        "title": null,
+        "text": "good app and sasta me h"
+    },
+    {
+        "id": "5ba4bb8f-7018-4697-9b00-bbdcf03c945f",
+        "date": "2026-12-22",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "good \ud83d\udc4d"
+    },
+    {
+        "id": "4264e69b-cb15-45ab-9921-6bfd604a610d",
+        "date": "2026-12-22",
+        "score": 1,
+        "scoreText": "1",
+        "title": null,
+        "text": "this app show money like I am his father",
+        "vaf_app_quality_usability": 2,
+        "vaf_app_quality_stability": 1,
+        "vaf_app_quality_visual_appeal": 3
+    },
+    {
+        "id": "41ae8ee1-0603-4ea0-9253-0d456d06ea5a",
+        "date": "2026-12-22",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "This app is very useful and very helpful for traveling."
+    },
+    {
+        "id": "1d509155-ffed-465e-96cf-7e5a167a0fab",
+        "date": "2026-12-22",
+        "score": 4,
+        "scoreText": "4",
+        "title": null,
+        "text": "That's ok"
+    },
+    {
+        "id": "19baa977-d827-4eb2-a827-6c9bcb22d8e3",
+        "date": "2026-12-22",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "Dilip babu is a superb man ."
+    },
+    {
         "id": "fc056045-f65b-4ff6-a60a-ca77c418c9b0",
         "date": "2026-12-21",
         "score": 5,

@@ -1,5 +1,48 @@
 [
     {
+        "id": "fd512b53-96e4-4d6a-be1d-ce8edf70e13c",
+        "date": "2026-12-22",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "good app"
+    },
+    {
+        "id": "dc9228b1-1bdd-4ac0-973d-874f8df10440",
+        "date": "2026-12-22",
+        "score": 4,
+        "scoreText": "4",
+        "title": null,
+        "text": "Great."
+    },
+    {
+        "id": "b8e69465-6b41-422a-be66-3f00493d526d",
+        "date": "2026-12-22",
+        "score": 1,
+        "scoreText": "1",
+        "title": null,
+        "text": "drivers Cheat here , customer care is unresponsive"
+    },
+    {
+        "id": "a1f123a7-fab7-4bd7-a794-9f0a8dcc8bf7",
+        "date": "2026-12-22",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "good"
+    },
+    {
+        "id": "819f0bfd-94cd-4f0b-8cc9-fd0d578f7476",
+        "date": "2026-12-22",
+        "score": 1,
+        "scoreText": "1",
+        "title": null,
+        "text": "Please Don't go with Namma yatri, they are froud, they will change our booking location, where ever they want to drop, if we are facing any issues, they say sorry and close the issue, Such a pathetic app, \ud83d\ude1e, if they have a probl with app u should solve this, If sharing the issue also, they say sorry that's it, No solution again we should another ride, rised complaint no solution from ur side, waste of time, already uninstall the app thank you for warst experience",
+        "vaf_app_quality_performance": 2,
+        "vaf_app_quality_battery_efficiency": 1,
+        "vaf_app_quality_ads_presence": 1
+    },
+    {
         "id": "ebb9f43c-5a9e-4c48-8ee8-4819b530e314",
         "date": "2026-12-21",
         "score": 5,
@@ -30,6 +73,14 @@
         "scoreText": "5",
         "title": null,
         "text": "ok"
+    },
+    {
+        "id": "68393172-5fc1-4e4a-a2ef-c5cbee9c25a0",
+        "date": "2026-12-21",
+        "score": 4,
+        "scoreText": "4",
+        "title": null,
+        "text": "Good"
     },
     {
         "id": "ef3d8d32-3f94-4081-9286-5850c7858d50",
