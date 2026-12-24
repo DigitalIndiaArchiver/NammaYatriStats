@@ -11,14 +11,14 @@
     "summary": "0% commission ride booking app for lowest price bike taxi, auto & cab rides",
     "installs": "500,000+",
     "minInstalls": 500000,
-    "maxInstalls": 516803,
-    "score": 3.824,
+    "maxInstalls": 516860,
+    "score": 3.82,
     "scoreText": "3.8",
     "ratings": 2498,
     "reviews": "https://gplayapi.cashlessconsumer.in/api/apps/in.mobility.manayatri/reviews",
     "histogram": {
-        "1": 539,
-        "2": 129,
+        "1": 549,
+        "2": 119,
         "3": 129,
         "4": 129,
         "5": 1568

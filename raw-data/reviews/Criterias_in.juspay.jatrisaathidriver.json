@@ -1,4 +1,7 @@
 {
+    "vaf_app_quality_stability": 1,
+    "vaf_app_quality_ads_intrusiveness": 1,
+    "vaf_app_quality_usability": 1,
     "vaf_app_quality_battery_efficiency": 1,
     "vaf_app_quality_visual_appeal": 1,
     "vaf_app_quality_performance": 1,

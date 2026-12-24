@@ -1,5 +1,16 @@
 [
     {
+        "id": "71155808-d357-469c-9384-f3cc022c7b3c",
+        "date": "2026-12-23",
+        "score": 1,
+        "scoreText": "1",
+        "title": null,
+        "text": "Application problem device huge background battery usage,,,",
+        "vaf_app_quality_stability": 2,
+        "vaf_app_quality_ads_intrusiveness": 1,
+        "vaf_app_quality_usability": 2
+    },
+    {
         "id": "cfb90b59-53a0-4f2f-a036-cd03eb725a52",
         "date": "2026-12-20",
         "score": 3,
