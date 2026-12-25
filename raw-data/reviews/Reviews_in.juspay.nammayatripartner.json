@@ -1,5 +1,64 @@
 [
     {
+        "id": "bd82e592-00c5-4096-b6b2-a601cbc728dd",
+        "date": "2026-12-24",
+        "score": 4,
+        "scoreText": "4",
+        "title": null,
+        "text": "good"
+    },
+    {
+        "id": "95d39e2e-fb96-4d02-b844-285f35079300",
+        "date": "2026-12-24",
+        "score": 1,
+        "scoreText": "1",
+        "title": null,
+        "text": "app not good Company \ud83d\ude21\ud83d\ude21\ud83d\ude21\ud83d\ude21\ud83d\ude21\ud83d\ude21\ud83d\ude21\ud83d\ude21\ud83d\ude21\ud83d\ude21\ud83d\ude21\ud83d\ude21\ud83d\ude21\ud83d\ude21\ud83d\ude21\ud83d\ude21\ud83d\ude21\ud83d\ude21\ud83d\ude21\ud83d\ude21\ud83d\ude21",
+        "vaf_app_quality_ads_intrusiveness": 3,
+        "vaf_app_quality_battery_heat": 3,
+        "vaf_app_quality_usability": 3
+    },
+    {
+        "id": "8f4d8cd9-5fec-49cb-a908-de6bc6fe13c5",
+        "date": "2026-12-24",
+        "score": 4,
+        "scoreText": "4",
+        "title": null,
+        "text": "namma yatri app is good."
+    },
+    {
+        "id": "76e463f6-67b6-4744-ae57-c93a05457286",
+        "date": "2026-12-24",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "nice"
+    },
+    {
+        "id": "2dfe8dd8-e6f0-482a-8b10-a44ed72c4ca0",
+        "date": "2026-12-24",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "good"
+    },
+    {
+        "id": "264c998c-75e6-4785-b45b-11c440e9259b",
+        "date": "2026-12-24",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "good"
+    },
+    {
+        "id": "11895e6c-8a50-4ee6-aff0-321ba335683d",
+        "date": "2026-12-24",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "good"
+    },
+    {
         "id": "d62d9bc7-3ad3-4d72-8490-23711d6461eb",
         "date": "2026-12-23",
         "score": 5,

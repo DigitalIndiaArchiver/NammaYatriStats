@@ -10,17 +10,17 @@
     "summary": "App for Cab & Auto Drivers. 0% Commission. 100% Transparent.",
     "installs": "100,000+",
     "minInstalls": 100000,
-    "maxInstalls": 498500,
-    "score": 4.834987,
+    "maxInstalls": 498639,
+    "score": 4.834891,
     "scoreText": "4.8",
-    "ratings": 51431,
+    "ratings": 51447,
     "reviews": "https://gplayapi.cashlessconsumer.in/api/apps/net.openkochi.yatripartner/reviews",
     "histogram": {
-        "1": 1180,
+        "1": 1181,
         "2": 299,
         "3": 610,
-        "4": 1640,
-        "5": 47697
+        "4": 1641,
+        "5": 47710
     },
     "price": 0,
     "free": true,

@@ -1,5 +1,104 @@
 [
     {
+        "id": "edb62880-c0d6-42c9-ac27-a94857c781c6",
+        "date": "2026-12-24",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "good"
+    },
+    {
+        "id": "cc67ba44-a1d5-426c-bcf6-a3e57e8d3a75",
+        "date": "2026-12-24",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "good service really"
+    },
+    {
+        "id": "b7496e69-edf2-434f-a2ce-aebc044ca5f7",
+        "date": "2026-12-24",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "nice trip"
+    },
+    {
+        "id": "ac2fe791-1c97-4b63-9e91-bf153f168da9",
+        "date": "2026-12-24",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "Namma Yatri is a very nice yatra app. Financially cut down cost by over 50 percent and technically I was monitored throughout the journey. thanks"
+    },
+    {
+        "id": "a1db1314-e4c4-4b10-a8c8-e677acd415fb",
+        "date": "2026-12-24",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "very good service"
+    },
+    {
+        "id": "99ba2b36-7569-4b1b-88c4-995b872aad5a",
+        "date": "2026-12-24",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "Good"
+    },
+    {
+        "id": "6b196fdd-ab08-4587-90b7-40cae66df958",
+        "date": "2026-12-24",
+        "score": 4,
+        "scoreText": "4",
+        "title": null,
+        "text": "very good \ud83d\udc4d"
+    },
+    {
+        "id": "64d7c7d1-f3bb-4269-8c09-a0b447619472",
+        "date": "2026-12-24",
+        "score": 1,
+        "scoreText": "1",
+        "title": null,
+        "text": "Terrible Experience 1. Driver talking very loudly the whole time, despite requests. 2. Very uncomfortable cab seat with no window buttons/handle 3. Taking very sharp turns and brakes while driving."
+    },
+    {
+        "id": "46dc87ae-c4bc-47fb-927a-71f35d4d9f16",
+        "date": "2026-12-24",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "Excellent service with quality rides compared to other apps"
+    },
+    {
+        "id": "2c16856e-9ad1-4829-aa93-d1b934120c9a",
+        "date": "2026-12-24",
+        "score": 1,
+        "scoreText": "1",
+        "title": null,
+        "text": "wast"
+    },
+    {
+        "id": "1b5dfbcb-d6fe-4ed4-b047-5e4c7d6d2015",
+        "date": "2026-12-24",
+        "score": 4,
+        "scoreText": "4",
+        "title": null,
+        "text": "Nice experience"
+    },
+    {
+        "id": "00b7c03b-f30b-4a21-817c-5992a55ab1ee",
+        "date": "2026-12-24",
+        "score": 1,
+        "scoreText": "1",
+        "title": null,
+        "text": "Driver took my OTP, then demanded Rs. 20 extra \"because it's Sunday\". No such rule exists. I refused. He haggled down to Rs. 10, I refused again. At the drop I paid the full Rs. 150 in cash and he started screaming at me for Rs. 10 more. I reported it in the app and got one automated \"our team will get in touch shortly\". Days later, not a single human has replied. A driver can invent charges and scream at you, and Namma Yatri's support is a bot that vanishes.",
+        "vaf_app_quality_performance": 2,
+        "vaf_app_quality_ads_intrusiveness": 1,
+        "vaf_app_quality_usability": 2
+    },
+    {
         "id": "fee8a111-7011-4ac1-83a9-e162ec091607",
         "date": "2026-12-23",
         "score": 5,

@@ -10,17 +10,17 @@
     "summary": "Join the Government of West Bengal's Cab Service and Earn with Yatri Sathi",
     "installs": "500,000+",
     "minInstalls": 500000,
-    "maxInstalls": 534242,
-    "score": 4.802177,
+    "maxInstalls": 534743,
+    "score": 4.802781,
     "scoreText": "4.8",
-    "ratings": 78493,
+    "ratings": 78570,
     "reviews": "https://gplayapi.cashlessconsumer.in/api/apps/in.juspay.jatrisaathidriver/reviews",
     "histogram": {
-        "1": 1937,
-        "2": 735,
+        "1": 1936,
+        "2": 725,
         "3": 1162,
         "4": 3248,
-        "5": 71408
+        "5": 71496
     },
     "price": 0,
     "free": true,
