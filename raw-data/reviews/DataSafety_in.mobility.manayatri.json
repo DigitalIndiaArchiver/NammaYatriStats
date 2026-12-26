@@ -10,22 +10,16 @@
         ],
         "collectedData": [
             {
-                "data": "SMS or MMS",
-                "optional": true,
-                "purpose": "App functionality, Analytics, Developer communications, Fraud prevention, security, and compliance, Personalization, Account management",
-                "type": "Messages"
-            },
-            {
                 "data": "Contacts",
                 "optional": true,
                 "purpose": "App functionality, Personalization, Account management",
                 "type": "Contacts"
             },
             {
-                "data": "Device or other IDs",
+                "data": "Phone number",
                 "optional": false,
-                "purpose": "App functionality, Analytics, Developer communications, Advertising or marketing, Account management",
-                "type": "Device or other IDs"
+                "purpose": "App functionality, Analytics, Developer communications, Fraud prevention, security, and compliance",
+                "type": "Personal info"
             },
             {
                 "data": "Crash logs",
@@ -46,10 +40,16 @@
                 "type": "App info and performance"
             },
             {
-                "data": "Phone number",
+                "data": "SMS or MMS",
+                "optional": true,
+                "purpose": "App functionality, Analytics, Developer communications, Fraud prevention, security, and compliance, Personalization, Account management",
+                "type": "Messages"
+            },
+            {
+                "data": "Device or other IDs",
                 "optional": false,
-                "purpose": "App functionality, Analytics, Developer communications, Fraud prevention, security, and compliance",
-                "type": "Personal info"
+                "purpose": "App functionality, Analytics, Developer communications, Advertising or marketing, Account management",
+                "type": "Device or other IDs"
             }
         ],
         "securityPractices": [
