@@ -1,5 +1,82 @@
 [
     {
+        "id": "ca46a90a-5d3b-49cc-9b9b-390691f3b4a9",
+        "date": "2026-12-26",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "super"
+    },
+    {
+        "id": "b387b9a4-53b2-4926-bd75-6254a6fcaaf1",
+        "date": "2026-12-26",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "very good"
+    },
+    {
+        "id": "addd7af1-cfe0-4bb6-a068-b1241ffc83a9",
+        "date": "2026-12-26",
+        "score": 1,
+        "scoreText": "1",
+        "title": null,
+        "text": "trips NO customers NO only advertisement, 6 month once one trip received, picup distance is long drop distance is short.....",
+        "vaf_never_display_ads_experience": null,
+        "vaf_never_display_ease_of_use": null
+    },
+    {
+        "id": "9efcf68f-4ea5-4a77-908e-fc53b0416be4",
+        "date": "2026-12-26",
+        "score": 3,
+        "scoreText": "3",
+        "title": null,
+        "text": "Location the updates"
+    },
+    {
+        "id": "91e56f6c-b6d3-4d37-9d0e-1463cbde6dbd",
+        "date": "2026-12-26",
+        "score": 4,
+        "scoreText": "4",
+        "title": null,
+        "text": "good for earnings",
+        "vaf_app_quality_battery_efficiency": 1,
+        "vaf_app_quality_ads_frequency": 3,
+        "vaf_app_quality_visual_appeal": 2
+    },
+    {
+        "id": "8de48b16-038b-4ff5-896c-7273eb3a20ad",
+        "date": "2026-12-26",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "good"
+    },
+    {
+        "id": "6f6ef1e7-fd26-40db-a250-a9872d5653e9",
+        "date": "2026-12-26",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "Good"
+    },
+    {
+        "id": "6b4927d8-6e0b-4ec9-8320-842db6f8f7e8",
+        "date": "2026-12-26",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "good"
+    },
+    {
+        "id": "1b606a10-1a2b-4618-9d51-34cc794d872c",
+        "date": "2026-12-26",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "good"
+    },
+    {
         "id": "c00b6a14-0fb3-44db-aafe-82a0c20248dd",
         "date": "2026-12-25",
         "score": 5,
