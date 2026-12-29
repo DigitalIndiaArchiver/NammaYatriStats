@@ -2,12 +2,6 @@
     "results": {
         "sharedData": [
             {
-                "data": "Files and docs",
-                "optional": false,
-                "purpose": "App functionality",
-                "type": "Files and docs"
-            },
-            {
                 "data": "Approximate location",
                 "optional": false,
                 "purpose": "Analytics",
@@ -20,6 +14,12 @@
                 "type": "Location"
             },
             {
+                "data": "Files and docs",
+                "optional": false,
+                "purpose": "App functionality",
+                "type": "Files and docs"
+            },
+            {
                 "data": "Phone number",
                 "optional": false,
                 "purpose": "App functionality, Analytics, Developer communications, Fraud prevention, security, and compliance, Account management",
@@ -27,6 +27,24 @@
             }
         ],
         "collectedData": [
+            {
+                "data": "Device or other IDs",
+                "optional": true,
+                "purpose": "App functionality, Analytics, Developer communications, Fraud prevention, security, and compliance, Personalization",
+                "type": "Device or other IDs"
+            },
+            {
+                "data": "Emails",
+                "optional": true,
+                "purpose": "App functionality, Analytics, Developer communications, Advertising or marketing, Fraud prevention, security, and compliance, Account management",
+                "type": "Messages"
+            },
+            {
+                "data": "SMS or MMS",
+                "optional": true,
+                "purpose": "App functionality, Account management",
+                "type": "Messages"
+            },
             {
                 "data": "Contacts",
                 "optional": true,
@@ -62,24 +80,6 @@
                 "optional": false,
                 "purpose": "App functionality, Analytics, Developer communications, Fraud prevention, security, and compliance, Personalization, Account management",
                 "type": "Personal info"
-            },
-            {
-                "data": "Device or other IDs",
-                "optional": true,
-                "purpose": "App functionality, Analytics, Developer communications, Fraud prevention, security, and compliance, Personalization",
-                "type": "Device or other IDs"
-            },
-            {
-                "data": "Emails",
-                "optional": true,
-                "purpose": "App functionality, Analytics, Developer communications, Advertising or marketing, Fraud prevention, security, and compliance, Account management",
-                "type": "Messages"
-            },
-            {
-                "data": "SMS or MMS",
-                "optional": true,
-                "purpose": "App functionality, Account management",
-                "type": "Messages"
             }
         ],
         "securityPractices": [

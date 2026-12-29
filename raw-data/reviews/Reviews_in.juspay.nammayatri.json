@@ -1,5 +1,72 @@
 [
     {
+        "id": "d44db033-0425-453d-a440-ff4aca5b025f",
+        "date": "2026-12-27",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "ok"
+    },
+    {
+        "id": "cc6cf8a8-79d8-4e84-9991-5415ca187181",
+        "date": "2026-12-27",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "good \ud83d\udc4d"
+    },
+    {
+        "id": "cb871f84-8488-47be-93a8-82f5d97417ef",
+        "date": "2026-12-27",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "good"
+    },
+    {
+        "id": "bf6649fa-42cd-4088-9a5c-e49bb1f8fbf7",
+        "date": "2026-12-27",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "Great guy"
+    },
+    {
+        "id": "b98dcd1c-be9c-4a9d-95f2-21e4749409e4",
+        "date": "2026-12-27",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "bad",
+        "vaf_app_quality_visual_appeal": 1,
+        "vaf_app_quality_battery_efficiency": 1,
+        "vaf_app_quality_ads_intrusiveness": null
+    },
+    {
+        "id": "b8cd7173-8a57-4789-8acd-5008a484df70",
+        "date": "2026-12-27",
+        "score": 1,
+        "scoreText": "1",
+        "title": null,
+        "text": "Zero support. Don't even reply. Prices are higher than other apps."
+    },
+    {
+        "id": "ace30a11-486a-4200-8dbb-35f552f0e63b",
+        "date": "2026-12-27",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "Very good service."
+    },
+    {
+        "id": "5bd8c944-8c9c-456b-bfb2-5930a3a607a5",
+        "date": "2026-12-27",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "good service"
+    },
+    {
         "id": "e9342938-8542-48d6-a012-e37beb288f2c",
         "date": "2026-12-26",
         "score": 5,
