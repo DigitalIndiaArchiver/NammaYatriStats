@@ -1,5 +1,69 @@
 [
     {
+        "id": "ff15e343-6d68-4a9f-9827-6c77207871c1",
+        "date": "2026-12-29",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "good app"
+    },
+    {
+        "id": "f1f965d7-9f90-4580-8ff0-591dd471c292",
+        "date": "2026-12-29",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "super"
+    },
+    {
+        "id": "e1bfda96-ad22-4d7d-981f-6ef1d21d2fa9",
+        "date": "2026-12-29",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "good"
+    },
+    {
+        "id": "dddc8de7-e48e-402a-8667-c45d33f39897",
+        "date": "2026-12-29",
+        "score": 1,
+        "scoreText": "1",
+        "title": null,
+        "text": "no trips"
+    },
+    {
+        "id": "b0eafad2-80d9-49a5-baef-a3279bea4736",
+        "date": "2026-12-29",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "Excellent service from Namma Yatri! Very professional, friendly and reliable. The app is easy to use and the overall experience was smooth and satisfying. Highly recommended. Thank you for the great service!"
+    },
+    {
+        "id": "7194b2f0-d52f-4a6d-b85a-0f67e97a6414",
+        "date": "2026-12-29",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "ok"
+    },
+    {
+        "id": "69d69081-190c-4f0b-8b39-3e242cea34d8",
+        "date": "2026-12-29",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "Super \ud83d\udc4d"
+    },
+    {
+        "id": "0c990286-be3e-4b3a-9037-376ccb584d1f",
+        "date": "2026-12-29",
+        "score": 1,
+        "scoreText": "1",
+        "title": null,
+        "text": "bad"
+    },
+    {
         "id": "d30ddec9-fea2-44d8-a15f-85ce192c6145",
         "date": "2026-12-28",
         "score": 4,

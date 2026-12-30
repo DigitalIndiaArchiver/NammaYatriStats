@@ -1,5 +1,88 @@
 [
     {
+        "id": "ff948ad8-a4ef-4cdf-a168-6103e70274ef",
+        "date": "2026-12-29",
+        "score": 1,
+        "scoreText": "1",
+        "title": null,
+        "text": "Recently installed this app. Never gets past through login. The app screen is stuck there.",
+        "vaf_app_quality_performance": 3,
+        "vaf_app_quality_visual_appeal": 1,
+        "vaf_app_quality_battery_heat": 2
+    },
+    {
+        "id": "ed0beee2-3342-4097-93af-be7f2f131a8f",
+        "date": "2026-12-29",
+        "score": 4,
+        "scoreText": "4",
+        "title": null,
+        "text": "very nice"
+    },
+    {
+        "id": "c306ce40-f335-44cf-9798-5330c1eae820",
+        "date": "2026-12-29",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "good app but the drivers consultation is heavy better option please you start bike taxi I use regular"
+    },
+    {
+        "id": "9ecaa99d-3c38-4d01-9a86-acb590c08777",
+        "date": "2026-12-29",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "good"
+    },
+    {
+        "id": "9c38a6ea-be07-4a8f-91e6-04b7087a4794",
+        "date": "2026-12-29",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "it's good ride but while booking y not the app is taking nearby areas location instead of taking some 100 kms location and it's general thinking that a passenger will not go by auto to faraway places which shown in the location ok so plz rectify it immediately to avoid very serious problem to customers ok and plz try to give just nearby areas which shows exactly ok"
+    },
+    {
+        "id": "8a91790b-507e-4c68-8d9d-d937cee19eb1",
+        "date": "2026-12-29",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "good service"
+    },
+    {
+        "id": "6fb6e4d9-5c98-4bb6-88c5-a094e0908a09",
+        "date": "2026-12-29",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "Good"
+    },
+    {
+        "id": "3cc6cce5-77e5-462d-aed8-f57176097cb1",
+        "date": "2026-12-29",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "excellent"
+    },
+    {
+        "id": "31f70b04-5053-4f31-8d72-655f6cf2c160",
+        "date": "2026-12-29",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "good \ud83d\udc4d"
+    },
+    {
+        "id": "1bda8c82-e83b-40e7-a3cb-07141abecbeb",
+        "date": "2026-12-29",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "very good auto ride"
+    },
+    {
         "id": "faa9cc22-df09-493e-8ca4-f69e2287166f",
         "date": "2026-12-28",
         "score": 5,
