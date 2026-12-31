@@ -16,10 +16,16 @@
                 "type": "Messages"
             },
             {
-                "data": "Device or other IDs",
+                "data": "Contacts",
+                "optional": true,
+                "purpose": "App functionality, Personalization, Account management",
+                "type": "Contacts"
+            },
+            {
+                "data": "Phone number",
                 "optional": false,
-                "purpose": "App functionality, Analytics, Developer communications, Advertising or marketing, Account management",
-                "type": "Device or other IDs"
+                "purpose": "App functionality, Analytics, Developer communications, Fraud prevention, security, and compliance",
+                "type": "Personal info"
             },
             {
                 "data": "Crash logs",
@@ -40,16 +46,10 @@
                 "type": "App info and performance"
             },
             {
-                "data": "Phone number",
+                "data": "Device or other IDs",
                 "optional": false,
-                "purpose": "App functionality, Analytics, Developer communications, Fraud prevention, security, and compliance",
-                "type": "Personal info"
-            },
-            {
-                "data": "Contacts",
-                "optional": true,
-                "purpose": "App functionality, Personalization, Account management",
-                "type": "Contacts"
+                "purpose": "App functionality, Analytics, Developer communications, Advertising or marketing, Account management",
+                "type": "Device or other IDs"
             }
         ],
         "securityPractices": [
@@ -62,11 +62,6 @@
                 "practice": "You can request that data be deleted",
                 "description": "The developer provides a way for you to request that your data be deleted",
                 "descriptionHTML": "The developer provides a way for you to request that your data be deleted"
-            },
-            {
-                "practice": "Committed to follow the Play Families Policy",
-                "description": "The developer has committed to follow the Play Families Policy for this app. See the policy",
-                "descriptionHTML": "The developer has committed to follow the Play Families Policy for this app. <a href=\"https://support.google.com/googleplay/android-developer/answer/9893335\" target=\"_blank\">See the policy</a>"
             }
         ],
         "privacyPolicyUrl": "https://www.manayatri.in/privacy-policy/"

@@ -1,5 +1,48 @@
 [
     {
+        "id": "f4f9dc19-ac7b-4579-a31c-0b0b44d0b384",
+        "date": "2026-12-30",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "good \ud83d\ude0a"
+    },
+    {
+        "id": "f2ff20ca-b441-48dd-a4d9-c78d477429c3",
+        "date": "2026-12-30",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "ok"
+    },
+    {
+        "id": "e0e83c39-22a5-4488-827f-3c0470cf7079",
+        "date": "2026-12-30",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "good"
+    },
+    {
+        "id": "d59cd3ac-9ae8-425a-b821-287a2e05ea26",
+        "date": "2026-12-30",
+        "score": 1,
+        "scoreText": "1",
+        "title": null,
+        "text": "app bookings speed"
+    },
+    {
+        "id": "6e4dbca1-61ba-4768-bcf3-4017eb52c2cf",
+        "date": "2026-12-30",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "ok",
+        "vaf_app_quality_ads_intrusiveness": 1,
+        "vaf_app_quality_ads_frequency": 1,
+        "vaf_app_quality_stability": 1
+    },
+    {
         "id": "ff15e343-6d68-4a9f-9827-6c77207871c1",
         "date": "2026-12-29",
         "score": 5,

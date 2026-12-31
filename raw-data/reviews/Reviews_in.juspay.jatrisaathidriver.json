@@ -1,5 +1,32 @@
 [
     {
+        "id": "5de163a6-bfb6-4730-9b8e-03af09df559a",
+        "date": "2026-12-30",
+        "score": 3,
+        "scoreText": "3",
+        "title": null,
+        "text": "please provide Auto Service for long distance...."
+    },
+    {
+        "id": "2c1be4bc-cd18-4b02-b9f3-554329216492",
+        "date": "2026-12-30",
+        "score": 5,
+        "scoreText": "5",
+        "title": null,
+        "text": "\ud83d\udc4d"
+    },
+    {
+        "id": "25670614-6213-4de0-b27e-dcec13b062bd",
+        "date": "2026-12-30",
+        "score": 1,
+        "scoreText": "1",
+        "title": null,
+        "text": "application being automatically by itself getting online Team please look at the issue it's serious",
+        "vaf_app_quality_stability": 2,
+        "vaf_app_quality_visual_appeal": 2,
+        "vaf_app_quality_ads_presence": 1
+    },
+    {
         "id": "6898f0d9-2dec-4bea-947b-d557a39d3445",
         "date": "2026-12-28",
         "score": 5,
